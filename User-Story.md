@@ -1,8 +1,11 @@
 [User Story](https://github.com/FariaKarim/CSE-327-Project/blob/master/User%20Stories.docx)
 
 User Stories
+
 Project Type: Health Management System
+
 ============================1==============================
+
 As a user 
 I want to calculate my BMI
 So that, I can get idea whether my weight is perfect or not.
