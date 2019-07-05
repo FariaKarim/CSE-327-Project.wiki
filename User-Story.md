@@ -1,4 +1,4 @@
-[User Story](https://github.com/FariaKarim/CSE-327-Project/blob/master/User%20Stories.docx)
+[User Story.docx](https://github.com/FariaKarim/CSE-327-Project/blob/master/User%20Story.docx)
 
 User Stories
 
