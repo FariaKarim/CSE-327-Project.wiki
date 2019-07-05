@@ -1,3 +1,5 @@
+[SRS.pdf](https://github.com/FariaKarim/CSE-327-Project/blob/master/SRS.pdf)
+
 Chapter 1
 
 Introduction
