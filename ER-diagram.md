@@ -1,0 +1,1 @@
+[Click here to view ER diagram](https://github.com/FariaKarim/CSE-327-Project/blob/master/ER%20diagram.jpg)
