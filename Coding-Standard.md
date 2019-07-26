@@ -1,1 +1,1 @@
- Our Project Coding Standard Followed "**Camel Casing**"
+ Our Project Coding Standard Followed "**camelCasing**"
